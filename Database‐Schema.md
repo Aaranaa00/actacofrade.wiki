@@ -1,4 +1,4 @@
-# 🗄️ Database Schema Documentation (PostgreSQL)
+# Database Schema Documentation (PostgreSQL)
 
 This page describes the structure and entities of the **ActaCofrade** database. The raw `.sql` file that defines this schema is managed by tool migrations and is located at: 
 `backend/src/main/resources/db/migration/V1__schema_initial.sql`.
